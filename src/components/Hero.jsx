@@ -81,7 +81,7 @@ export default function Hero() {
             </Link>
             <a
               href="/Eslam_Ayman_Resume.pdf"
-              download
+              download="Eslam Ayman Resume.pdf"
               className="secondary-button inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white/70 px-6 py-3.5 font-bold text-slate-800 backdrop-blur transition dark:border-slate-700 dark:bg-slate-900/60 dark:text-white"
             >
               <Download size={18} />
