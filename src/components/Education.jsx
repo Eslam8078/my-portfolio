@@ -67,6 +67,30 @@ export default function Education() {
             </div>
           </div>
         </motion.article>
+
+        <motion.article
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.65 }}
+          viewport={{ once: true }}
+          className="glass-card mx-auto mt-6 max-w-5xl rounded-[2rem] p-7 md:p-10"
+        >
+          <div className="flex flex-col gap-6 md:flex-row md:items-start">
+            <div className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl icon-tile">
+              <BookOpen size={32} />
+            </div>
+            <div className="flex-1">
+              <h3 className="text-2xl font-extrabold text-slate-900 dark:text-white">
+                MEAN Stack Training
+              </h3>
+              <p className="mt-1 font-semibold accent-text">NTI</p>
+              <p className="mt-6 leading-8 text-slate-600 dark:text-slate-400">
+                Hands-on training in the MEAN stack: MongoDB, Express.js, Angular, and
+                Node.js, covering REST APIs, authentication, and full-stack project work.
+              </p>
+            </div>
+          </div>
+        </motion.article>
       </div>
     </section>
   );
