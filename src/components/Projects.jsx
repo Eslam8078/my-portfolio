@@ -8,7 +8,6 @@ const FILTERS = [
   { id: "all", label: "All Projects" },
   { id: "fullstack", label: "Full-Stack" },
   { id: "frontend", label: "Frontend" },
-  { id: "backend", label: "Backend" },
   { id: "ai", label: "AI & Vision" },
 ];
 const TYPE_META = {
