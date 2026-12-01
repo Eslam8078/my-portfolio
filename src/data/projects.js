@@ -83,7 +83,7 @@ export const projects = [
       "Graduation project for Helwan University combining a React frontend with a Python Flask backend for handwritten text recognition and image-processing workflows.",
     technologies: ["Python", "Flask", "OpenCV", "Machine Learning", "React.js"],
     github: "https://github.com/Eslam8078/Handwritten-Text-Recognition",
-    live: null,
+    live: "https://handwritten-text-recognition-eslam14.vercel.app",
     type: "ai",
     featured: true,
   },
