@@ -1544,11 +1544,8 @@ button { font: inherit; }
   .projects-grid { grid-template-columns: 1fr; }
   .project-card__description { min-height: 0; }
   .project-filters {
-    justify-content: flex-start;
-    overflow-x: auto;
-    flex-wrap: nowrap;
-    padding-bottom: .3rem;
-    scrollbar-width: none;
+    justify-content: center;
+    flex-wrap: wrap;
   }
   .project-filters::-webkit-scrollbar { display: none; }
   .project-filter { flex: 0 0 auto; }
